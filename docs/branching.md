@@ -9,4 +9,6 @@ This keeps the main branch stable and safe for everyone.
 ## Example Commands
 
 git switch -c feature/branching
+git branch
+
 Branches also make code review easier, because each change is separate.
