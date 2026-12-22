@@ -10,3 +10,4 @@ Software engineering evolved as software became larger, more complex, and more i
 - 2010s — DevOps and cloud computing: Development and operations became more closely integrated, enabling automated testing, deployment, and frequent updates.
 - 2020s–present — AI-assisted engineering: AI increasingly assists with coding, testing, debugging, and documentation, while engineers focus on architecture, reliability, and system design.
 The overall evolution: As software complexity increased, the need for better organization, collaboration, automation, and systematic engineering methods increased with it.
+Software engineering evolved from an informal activity of writing computer programs into a systematic engineering discipline. This evolution was driven mainly by the increasing size, complexity, and importance of software.
