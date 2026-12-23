@@ -7,3 +7,6 @@ Software engineering began in the late 1960s as a response to the "software cris
 1. **Check the current status of your repository:**
    ```bash
    git status
+2. 3. **Compare the latest commit with the previous version:**
+   ```bash
+   git diff HEAD~1   
