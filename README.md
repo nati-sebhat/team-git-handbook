@@ -1,5 +1,8 @@
 # Team Git Handbook
 
+An assignment for **Introduction to Software Engineering and Computing**.
+
 ## Team Members
 
-Member 2: Nebiyu Biniyam
+1. Natnael Sebhat (Maintainer)
+2. Nebiyu Biniyam (Member 2)
