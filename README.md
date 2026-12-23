@@ -1,5 +1,8 @@
 # Team Git Handbook
 
+An assignment for **Introduction to Software Engineering and Computing**.
+
 ## Team Members
 
-Member 4: Obsan
+1. Natnael Sebhat (Maintainer)
+2. Obsan (Member 4)
