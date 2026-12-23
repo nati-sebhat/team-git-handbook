@@ -42,6 +42,10 @@ git add .
 ```
 Stages project changes for the next commit.
 
-## 7. Conclusion
+
+## 7. Real-World Example
+
+A hospital management system demonstrates these impacts. It reduces administrative costs, improves access to patient information, and reduces paper usage. However, it must protect confidential patient data and use resources efficiently.
+## 8. Conclusion
 
 Software supports economic growth, improves society, and can protect the environment. Responsible development and proper security measures help reduce its negative effects.
